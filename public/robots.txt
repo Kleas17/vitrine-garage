@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Disallow: /mentions-legales.html
+Disallow: /politique-confidentialite.html
+Disallow: /404.html
+
+Sitemap: https://www.garagemartinlyon.fr/sitemap.xml

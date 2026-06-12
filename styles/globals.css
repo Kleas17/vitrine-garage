@@ -1,0 +1,11 @@
+@import url("/css/style.css");
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+}
